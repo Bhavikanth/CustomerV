@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-02 02:53:32</sys_created_on>
+        <sys_id>02de2716c3a003107e5f10477d01313a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_868281_ecustom_0_ecustomervendor.x_868281_ecustom_0.ecustomervendor_user</sys_name>
+        <sys_package display_value="eCustomerVendor" source="x_868281_ecustom_0">f1bdef92c36003107e5f10477d013196</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="eCustomerVendor">f1bdef92c36003107e5f10477d013196</sys_scope>
+        <sys_security_acl display_value="x_868281_ecustom_0_ecustomervendor">4ede2716c3a003107e5f10477d013134</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_02de2716c3a003107e5f10477d01313a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-02 02:53:32</sys_updated_on>
+        <sys_user_role display_value="x_868281_ecustom_0.ecustomervendor_user" name="x_868281_ecustom_0.ecustomervendor_user">46bd63d2c36003107e5f10477d01314c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

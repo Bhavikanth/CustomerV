@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b0de6fd2c3a003107e5f10477d013170" extends="task" label="eCustomerVendor" max_length="40" name="x_868281_ecustom_0_ecustomervendor" type="collection"/>
+</database>

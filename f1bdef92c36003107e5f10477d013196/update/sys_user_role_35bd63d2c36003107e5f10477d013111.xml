@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>GseGgY4bs5gW23X4/Bahd3W+0DIX4ZZ7a9fXxEm2RNw=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_868281_ecustom_0.ecustomervendor_admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>ecustomervendor_admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-02 02:48:36</sys_created_on>
+        <sys_id>35bd63d2c36003107e5f10477d013111</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_868281_ecustom_0.ecustomervendor_admin</sys_name>
+        <sys_package display_value="eCustomerVendor" source="x_868281_ecustom_0">f1bdef92c36003107e5f10477d013196</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="eCustomerVendor">f1bdef92c36003107e5f10477d013196</sys_scope>
+        <sys_update_name>sys_user_role_35bd63d2c36003107e5f10477d013111</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-02 02:48:36</sys_updated_on>
+    </sys_user_role>
+</record_update>
